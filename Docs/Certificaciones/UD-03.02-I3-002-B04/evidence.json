@@ -1,0 +1,86 @@
+{
+  "authorization": "NIMROEL-COMPAT-UD-03.02-I3-002",
+  "scope": "B04-historical-windows-x64-only",
+  "status": "PASS",
+  "production_integration_authorized": false,
+  "candidate": "83bbecce496bbdd664caf4ce6871ed951229218f",
+  "consumer": "223f1e49adfbc73be6a80c6ce36e7aab506450c2",
+  "production_pin": "4f282863737bcd8f5add401202a9e1064c133672",
+  "execution": {
+    "commands_pass": 99,
+    "commands_total": 99,
+    "archive_sha256": "f984e9aeb14ab1a0fa2f3f1975732218ebe9a99d9417209a24cdf7a72d439ea2",
+    "report_sha256": "59d475addf16b0dd4a366857a8b47e4cb5e8c8a54db66f58dc67fbca00a48488",
+    "manifest_verified": 160,
+    "manifest_total": 160,
+    "core_pass": 544,
+    "core_skip": 1,
+    "core_fail": 0,
+    "consumer_pack_pass": 12,
+    "python_pack_pass": 36,
+    "offline_pass": 96,
+    "bridge_checks_per_variant": 129,
+    "write_checks_per_variant": 16,
+    "read_checks_per_variant": 97,
+    "historical_read_pass": 97
+  },
+  "historical": {
+    "slot_sha256": "177aaaae55e4ae5e52a11fb20ee5e9ed0f43a61da22b2f909580746f41a51c60",
+    "slot_bytes": 2099,
+    "core_bytes": 1528,
+    "core_sha256": "274861c8d67d1da117f1a1b58f416b7d5b323d80dc981a9601c2405309090e8d",
+    "boundary_reference_sha256": "ac3b30c90e6bd49d531e7f2bbb717750452e778ff3de7f1a9a199cffdaab61d8",
+    "runner_sha256": "667b7d62c8ee0dbea3a478977c67405249c9bd1c7381df69302d1436676fbc20",
+    "boundary_script_sha256": "8a77d9c7c7030867d448b3dc4ce41a4d2b635f6ad2c7bf9e0f60ddac68432305"
+  },
+  "boundary": {
+    "source": "salida PowerShell aportada por propietario 2026-12-02; resumen transcrito, no archivo JSON original",
+    "historical": {
+      "pid": 21512,
+      "ok": true,
+      "errors": [],
+      "results": {
+        "catalogue": 21,
+        "corrupt": 5,
+        "future": 2,
+        "lock": "CONTENT_UNTRUSTED_RELEASE",
+        "truncated": 5
+      }
+    },
+    "base": {
+      "pid": 6336,
+      "exit": 0,
+      "ok": true,
+      "errors": [],
+      "dll_sha256": "df67bd3534f703b4d645833eacb5d0f93ec3943857bc9c05f4303a76d1c66458",
+      "results": {
+        "catalogue": 21,
+        "corrupt": 5,
+        "future": 2,
+        "lock": "CONTENT_UNTRUSTED_RELEASE",
+        "truncated": 5
+      }
+    },
+    "candidate": {
+      "pid": 27636,
+      "exit": 0,
+      "ok": true,
+      "errors": [],
+      "dll_sha256": "2417ef68d96883717d4e0f88681678b99be332db3815403e38caf14294003367",
+      "results": {
+        "catalogue": 21,
+        "corrupt": 5,
+        "future": 2,
+        "lock": "CONTENT_UNTRUSTED_RELEASE",
+        "truncated": 5
+      }
+    }
+  },
+  "codex_used": false,
+  "limitations": [
+    "No Android ARM64 físico, exportación ni integración productiva.",
+    "ZIP original conservado como adjunto; binarios y todos los archivos históricos no incluidos; hashes de DLL cotejados con el informe, no recalculados por auditor desde binarios.",
+    "Suplemento B04 auditado a partir de salida PowerShell, no JSON bruto adjunto; comprobaciones locales de hashes comunicadas por script.",
+    "No se certifican formatos Timeline/History ni corte físico de energía."
+  ]
+}
