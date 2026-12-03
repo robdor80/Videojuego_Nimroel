@@ -1,0 +1,815 @@
+{
+  "authorization": "NIMROEL-COMPAT-UD-03.03-I4-001",
+  "scope": "B04-historical-windows-x64-only",
+  "candidate": "3d5c676672f46906f547f454eb858a934f0dd7e3",
+  "consumer": "223f1e49adfbc73be6a80c6ce36e7aab506450c2",
+  "production_pin": "4f282863737bcd8f5add401202a9e1064c133672",
+  "production_integration_authorized": false,
+  "platform": "Windows-10-10.0.26200-SP0",
+  "python": "3.10.11",
+  "msvc": "14.51.36231",
+  "dependencies": {
+    "p": "4f282863737bcd8f5add401202a9e1064c133672",
+    "pc": "0fdf16925ef6171acc6f4f65c13d134ffd043df3",
+    "gc": "e83fd0904c13356ed1d4c3d09f8bb9132bdc6b77",
+    "gt": "b514bdc898e2951020cbdca1304b75f5950d1f59",
+    "jc": "bcb44594c50c495ee1e690602cdd71455942ad0e"
+  },
+  "commands": {
+    "consumer-worktree": {
+      "command": [
+        "git",
+        "-C",
+        "<USER>\\Documents\\GitHub\\b04i3-20261201-193127-282\\n",
+        "-c",
+        "core.longpaths=true",
+        "-c",
+        "core.autocrlf=false",
+        "worktree",
+        "add",
+        "--no-checkout",
+        "--detach",
+        "<LAB>\\nim\\n",
+        "223f1e49adfbc73be6a80c6ce36e7aab506450c2"
+      ],
+      "exit": 0,
+      "log_sha256": "da124c49d37eb949f3f0a7cd815a10df8c49a4dd7f9c370bd5f0ae22b7671961"
+    },
+    "consumer-sparse": {
+      "command": [
+        "git",
+        "-C",
+        "<LAB>\\nim\\n",
+        "-c",
+        "core.longpaths=true",
+        "-c",
+        "core.autocrlf=false",
+        "sparse-checkout",
+        "set",
+        "--cone",
+        ".github",
+        "ContentPacks",
+        "Docs",
+        "Game",
+        "Tools",
+        "Worldbuilding/Reinos/Reinos de los Hombres/Norgard/Territorios/Casa Valrik",
+        "Worldbuilding/Sistemas/Casa Valrik Defaults/Datos operativos",
+        "Worldbuilding/Sistemas/Nimroel Core/Datos operativos",
+        "Worldbuilding/Sistemas/Norgard Defaults/Datos operativos"
+      ],
+      "exit": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "consumer-checkout": {
+      "command": [
+        "git",
+        "-C",
+        "<LAB>\\nim\\n",
+        "-c",
+        "core.longpaths=true",
+        "-c",
+        "core.autocrlf=false",
+        "reset",
+        "--hard",
+        "223f1e49adfbc73be6a80c6ce36e7aab506450c2"
+      ],
+      "exit": 0,
+      "log_sha256": "d1d36922942ca6f740482179835b64fc13737b11bbcb521f4c515f5db73ddb15"
+    },
+    "historical-pack-build-check": {
+      "command": [
+        "<USER>\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        "Tools/CoreRPG413/pack.py",
+        "--check"
+      ],
+      "exit": 0,
+      "log_sha256": "2f0a9010b3a8edfa5c3c9634b5d92696e317aaff61b45a54adbd9cde89a4fae8"
+    },
+    "historical-pack-validation": {
+      "command": [
+        "<USER>\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        "Tools/CoreRPG413/validate.py",
+        "--core-root",
+        "<USER>\\Documents\\GitHub\\b04i3-20261201-193127-282\\p"
+      ],
+      "exit": 0,
+      "log_sha256": "95d3df8dcf4398b8f71a9db54fb46706f560b887356e65789bedf8bc05531248"
+    },
+    "historical-pack-tests": {
+      "command": [
+        "<USER>\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "Tools/CoreRPG413",
+        "-p",
+        "test_pack.py",
+        "-v"
+      ],
+      "exit": 0,
+      "log_sha256": "d43da2a5e5a77c8cc5a22238a151989f234b72363b3837ce0e6d48243a61aea1"
+    },
+    "candidate-pack-build-check": {
+      "command": [
+        "<USER>\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        "Tools/CoreRPG413/pack.py",
+        "--check"
+      ],
+      "exit": 0,
+      "log_sha256": "2f0a9010b3a8edfa5c3c9634b5d92696e317aaff61b45a54adbd9cde89a4fae8"
+    },
+    "candidate-pack-validation": {
+      "command": [
+        "<USER>\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        "Tools/CoreRPG413/validate.py",
+        "--core-root",
+        "<LAB>\\i4"
+      ],
+      "exit": 0,
+      "log_sha256": "95d3df8dcf4398b8f71a9db54fb46706f560b887356e65789bedf8bc05531248"
+    },
+    "candidate-pack-tests": {
+      "command": [
+        "<USER>\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "Tools/CoreRPG413",
+        "-p",
+        "test_pack.py",
+        "-v"
+      ],
+      "exit": 0,
+      "log_sha256": "c714e4e9314ff2fc0877c011a99ca479d9bd2635b9774d578160dde86a467a6b"
+    },
+    "stage": {
+      "command": [
+        "<USER>\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        "Tools/NIM07/stage_pack.py",
+        "--core-root",
+        "<LAB>\\i4"
+      ],
+      "exit": 0,
+      "log_sha256": "bda25ec4c1396638cd199df165e02830ad21123ddb6d8dcb94c6169adb9dce07"
+    },
+    "bridge-configure": {
+      "command": [
+        "cmake",
+        "-S",
+        "<LAB>\\nim\\n\\Game\\BridgeCoreRPG\\native",
+        "-B",
+        "<LAB>\\nim\\br",
+        "-G",
+        "Visual Studio 18 2026",
+        "-A",
+        "x64",
+        "-DFETCHCONTENT_SOURCE_DIR_CORERPG=<LAB>\\i4",
+        "-DFETCHCONTENT_SOURCE_DIR_GODOTCPP=<USER>\\Documents\\GitHub\\b04i3-20261201-193127-282\\gc",
+        "-DFETCHCONTENT_SOURCE_DIR_JSONCONS=<USER>\\Documents\\GitHub\\b04i3-20261201-193127-282\\jc"
+      ],
+      "exit": 0,
+      "log_sha256": "ea069c91841410d434a294f4fb31dbe5d4ffab08e4fb1e2f7791782555ec1732"
+    },
+    "bridge-build": {
+      "command": [
+        "cmake",
+        "--build",
+        "<LAB>\\nim\\br",
+        "--config",
+        "Release",
+        "--parallel",
+        "4",
+        "--target",
+        "nimroel_core"
+      ],
+      "exit": 0,
+      "log_sha256": "a237aea6a024e423c0fd176c5f1a77595d092738cd4fd0dd7e901ade3ab587fd"
+    },
+    "bridge-smoke": {
+      "command": [
+        "<USER>\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        "Tools/NIM06/native_lab.py",
+        "smoke",
+        "--functional"
+      ],
+      "exit": 0,
+      "log_sha256": "f230e6674c02a5b1f3ea641b12b49769ef39e815980875a858ac793c4af3600c"
+    },
+    "bridge-regressions": {
+      "command": [
+        "<USER>\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        "Tools/NIM06/native_lab.py",
+        "regressions",
+        "--functional"
+      ],
+      "exit": 0,
+      "log_sha256": "b2874e01b850b9ba046232dd3142c1fd76412a990f430e001791ccace8e6c238"
+    },
+    "base-import": {
+      "command": [
+        "<LAB>\\nim\\n\\Tools\\NIM06\\.cache\\windows\\Godot_v4.7.2-stable_win64_console.exe",
+        "--headless",
+        "--editor",
+        "--path",
+        "<LAB>\\nim\\base",
+        "--import",
+        "--quit"
+      ],
+      "exit": 0,
+      "log_sha256": "e676595c216fc6a9de5e24cc07bf28f1af49c176831ffa762f80012d3a17672d"
+    },
+    "v001-matrix": {
+      "command": [
+        "<USER>\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        "<USER>\\Documents\\GitHub\\b04i3-20261201-193127-282\\r\\original\\replay_b04.py",
+        "--godot",
+        "<LAB>\\nim\\n\\Tools\\NIM06\\.cache\\windows\\Godot_v4.7.2-stable_win64_console.exe",
+        "--base",
+        "<LAB>\\nim\\base",
+        "--doc",
+        "<LAB>\\nim\\n\\Game\\Host2D",
+        "--work",
+        "<LAB>\\nim\\v001",
+        "--fixtures",
+        "<LAB>\\nim\\fixtures"
+      ],
+      "exit": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "historical-replay": {
+      "command": [
+        "<USER>\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        "<USER>\\Documents\\GitHub\\b04i3-20261201-193127-282\\r\\original\\replay_b04.py",
+        "--godot",
+        "<LAB>\\nim\\n\\Tools\\NIM06\\.cache\\windows\\Godot_v4.7.2-stable_win64_console.exe",
+        "--base",
+        "<LAB>\\nim\\base",
+        "--doc",
+        "<LAB>\\nim\\n\\Game\\Host2D",
+        "--work",
+        "<LAB>\\nim\\historical",
+        "--fixtures",
+        "<LAB>\\nim\\history-fixtures",
+        "--historical",
+        "<USER>\\Documents\\GitHub\\b04i3-20261201-193127-282\\historical-base"
+      ],
+      "exit": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "core-configure": {
+      "command": [
+        "cmake",
+        "-S",
+        "<LAB>\\i4",
+        "-B",
+        "<LAB>\\nim\\ct",
+        "-G",
+        "Visual Studio 18 2026",
+        "-A",
+        "x64",
+        "-DBUILD_TESTING=ON",
+        "-DCORERPG_BUILD_CONTENT_JSON=ON",
+        "-DFETCHCONTENT_SOURCE_DIR_GOOGLETEST=<USER>\\Documents\\GitHub\\b04i3-20261201-193127-282\\gt",
+        "-DFETCHCONTENT_SOURCE_DIR_JSONCONS=<USER>\\Documents\\GitHub\\b04i3-20261201-193127-282\\jc",
+        "-DCORERPG_NIMROEL_SOURCE_DIR=<USER>\\Documents\\GitHub\\b04i3-20261201-193127-282\\pc"
+      ],
+      "exit": 0,
+      "log_sha256": "f94a379852e5c062668549b30dee5e39955b73d759ba028bcdab01c84cebff89"
+    },
+    "core-build": {
+      "command": [
+        "cmake",
+        "--build",
+        "<LAB>\\nim\\ct",
+        "--config",
+        "Release",
+        "--parallel",
+        "4"
+      ],
+      "exit": 0,
+      "log_sha256": "7f400d0ba10a9363c3a9a852bd6da8b22f5b4c4319f9a7c21b2647447d17be42"
+    },
+    "core-ci-pack-tests": {
+      "command": [
+        "ctest",
+        "--test-dir",
+        "<LAB>\\nim\\ct",
+        "-C",
+        "Release",
+        "-j",
+        "3",
+        "--no-tests=error",
+        "--output-on-failure",
+        "--output-junit",
+        "<LAB>\\nim\\ci-pack.xml"
+      ],
+      "exit": 0,
+      "log_sha256": "8f8cdfb8402b34d0ad1e0f9fdb3acec9c33b979c4ac932d4eca93baf52e7508a"
+    },
+    "core-current-configure": {
+      "command": [
+        "cmake",
+        "-S",
+        "<LAB>\\i4",
+        "-B",
+        "<LAB>\\nim\\ct",
+        "-DCORERPG_NIMROEL_SOURCE_DIR=<LAB>\\nim\\n"
+      ],
+      "exit": 0,
+      "log_sha256": "fd4cb99e649243f967ecb78cda4c8162ada5514f5f1cf68367ba333521d3ba7a"
+    },
+    "core-current-build": {
+      "command": [
+        "cmake",
+        "--build",
+        "<LAB>\\nim\\ct",
+        "--config",
+        "Release",
+        "--parallel",
+        "4",
+        "--target",
+        "corerpg_nimroel_integration_tests"
+      ],
+      "exit": 0,
+      "log_sha256": "f48a09c8cc98266ac529128107b902bd1188cbdf69f587c5bf017365e0e1cd00"
+    },
+    "core-current-pack-tests": {
+      "command": [
+        "ctest",
+        "--test-dir",
+        "<LAB>\\nim\\ct",
+        "-C",
+        "Release",
+        "-j",
+        "3",
+        "--no-tests=error",
+        "--output-on-failure",
+        "-R",
+        "^Nimroel",
+        "--output-junit",
+        "<LAB>\\nim\\current-pack.xml"
+      ],
+      "exit": 0,
+      "log_sha256": "aa8d3522f5bfda2cde211387b790ad52c154b65e88e28d6e086d47491ee98134"
+    }
+  },
+  "checks": {
+    "historical_inputs": {
+      "NIMROEL-B04-I3-002-evidence.zip": "f984e9aeb14ab1a0fa2f3f1975732218ebe9a99d9417209a24cdf7a72d439ea2",
+      "r/MSI-RESULTADO.json": "59d475addf16b0dd4a366857a8b47e4cb5e8c8a54db66f58dc67fbca00a48488",
+      "r/original/replay_b04.py": "667b7d62c8ee0dbea3a478977c67405249c9bd1c7381df69302d1436676fbc20",
+      "r/original/b04_boundary.gd": "8a77d9c7c7030867d448b3dc4ce41a4d2b635f6ad2c7bf9e0f60ddac68432305",
+      "Godot_v4.7.2-stable_win64.exe.zip": "731980f9608d61333e5baf54a2ef17210acc7a538446c0cb9969f002aca1e953",
+      "nb/Game/Host2D/native/bin/nimroel_core.windows.x86_64.dll": "df67bd3534f703b4d645833eacb5d0f93ec3943857bc9c05f4303a76d1c66458",
+      "app-layout.txt": "936a0440653aec5749944a8c2234668cd0ee7a68ef7772935c95dcb54b54958d",
+      "core-v3.bin": "274861c8d67d1da117f1a1b58f416b7d5b323d80dc981a9601c2405309090e8d",
+      "i4-witness.json": "11b5a2d7a49bb6a1846c1d83b0c94ebf8f3ded11a198eb93b55a1dbe45cf81f6",
+      "treskal.nimv001": "177aaaae55e4ae5e52a11fb20ee5e9ed0f43a61da22b2f909580746f41a51c60",
+      "treskal.nimv001.bak": "177aaaae55e4ae5e52a11fb20ee5e9ed0f43a61da22b2f909580746f41a51c60",
+      "v001/base-boundary.log": "ac3b30c90e6bd49d531e7f2bbb717750452e778ff3de7f1a9a199cffdaab61d8",
+      "evidencias.sha256": "9e6219716c61ced55a63fdb9a63d3460852cfc8ec827c3273775f6e57425f92e"
+    },
+    "historical_issues": [],
+    "previous_manifest": {
+      "verified": 160,
+      "total": 160,
+      "issues": []
+    },
+    "recovery": "MSVC map reports library names without .lib; built DLL and command logs preserved",
+    "candidate_bridge": {
+      "effective_core": "3d5c676672f46906f547f454eb858a934f0dd7e3",
+      "dll_sha256": "72c6d7b8248ef00d86194dcd181e5b2253fa93495f4e4f8c786098f9e736fa27",
+      "cache_sha256": "5b08bb1b0917c03c7dcb880c48b103483d9f96bb19b1458b41d6218c8262ebdc",
+      "link_map_sha256": "196876d247c32ccb5ba05a91b13a68fb88c7c52452a4ff0e0d54dfd742cd6a59",
+      "link_command_sha256": "2ad951fe4826fea79082dfa2918f73e5e8569be2af45fcfb2006d7d5cccf7984"
+    },
+    "smoke": {
+      "checks": 129,
+      "core_commit": "4f282863737bcd8f5add401202a9e1064c133672",
+      "errors": [],
+      "ok": true,
+      "scope": "native functional vertical; physical device acceptance separate"
+    },
+    "regressions": [
+      "NIM-01 SMOKE PASS: Godot importa escena y router; WorldState no mutado.",
+      "NIM-02 SMOKE PASS: flujo seguro, estados honestos y UI compatible.",
+      "NIM-03 SMOKE PASS: diagnóstico aislado, parser fail-closed, Core intacto.",
+      "NIM-04 SMOKE PASS: multiproveedor solo diagnóstico y Core intacto.",
+      "NIM-05 SMOKE PASS: fallback solo diagnóstico, Core y NPC bloqueados.",
+      "NIM-03 KEYBOARD PASS: virtual compacto, Bluetooth pantalla completa, sin doble descuento.",
+      "NIM06 LAYOUT PASS: 4 tamaños, JSON íntegro/final accesible, rueda/pan sintéticos, controles y escala Android/Windows.",
+      "NIM-07 I1 SMOKE PASS",
+      "NIM-07 I2 SMOKE PASS",
+      "NIM-07 I3 SMOKE PASS",
+      "NIM-07 I4 SMOKE PASS write",
+      "NIM-07 I4 SMOKE PASS read",
+      "Ran 8 tests in 0.526s",
+      "Ran 29 tests in 0.564s",
+      "Ran 11 tests in 1.088s"
+    ],
+    "native_v001": {
+      "independent_processes": true,
+      "reports": [
+        {
+          "checks": 16,
+          "device_execution": "NOT TESTED",
+          "errors": [],
+          "ok": true,
+          "phase": "write",
+          "pid": 31336,
+          "proof": {
+            "generation_context_sha256": "6ad814ba488e8bc26a9d5d185f530d70f608de34264aef6fe62d3b2d77c063cd",
+            "initial_sha256": "029eed6f7a4297a4127a7ab56af43ac9a3d3b3f2ea51934c76ca0263a4289245",
+            "snapshot_sha256": "274861c8d67d1da117f1a1b58f416b7d5b323d80dc981a9601c2405309090e8d",
+            "writer_pid": 31336
+          }
+        },
+        {
+          "checks": 97,
+          "device_execution": "NOT TESTED",
+          "errors": [],
+          "ok": true,
+          "phase": "read",
+          "pid": 27132,
+          "proof": {
+            "generation_context_sha256": "6ad814ba488e8bc26a9d5d185f530d70f608de34264aef6fe62d3b2d77c063cd",
+            "reader_pid": 27132,
+            "snapshot_sha256": "274861c8d67d1da117f1a1b58f416b7d5b323d80dc981a9601c2405309090e8d",
+            "writer_pid": 31336
+          }
+        }
+      ]
+    },
+    "matrix": {
+      "writers": {
+        "base": {
+          "report": {
+            "checks": 16,
+            "device_execution": "NOT TESTED",
+            "errors": [],
+            "ok": true,
+            "phase": "write",
+            "pid": 28360,
+            "proof": {
+              "generation_context_sha256": "6ad814ba488e8bc26a9d5d185f530d70f608de34264aef6fe62d3b2d77c063cd",
+              "initial_sha256": "029eed6f7a4297a4127a7ab56af43ac9a3d3b3f2ea51934c76ca0263a4289245",
+              "snapshot_sha256": "274861c8d67d1da117f1a1b58f416b7d5b323d80dc981a9601c2405309090e8d",
+              "writer_pid": 28360
+            }
+          },
+          "command": [
+            "<LAB>\\nim\\n\\Tools\\NIM06\\.cache\\windows\\Godot_v4.7.2-stable_win64_console.exe",
+            "--headless",
+            "--path",
+            "<LAB>\\nim\\base",
+            "--script",
+            "res://tests/nim07_i4_smoke.gd",
+            "--",
+            "--nim07-i4-write"
+          ],
+          "code": 0,
+          "appdata": "<LAB>\\nim\\v001\\base-write",
+          "log": "<LAB>\\nim\\v001\\base-write.log",
+          "package": {
+            "sha256": "177aaaae55e4ae5e52a11fb20ee5e9ed0f43a61da22b2f909580746f41a51c60",
+            "bytes": 2099,
+            "header": {
+              "content_contract": "0.1.0",
+              "core_length": "1528",
+              "core_sha256": "274861c8d67d1da117f1a1b58f416b7d5b323d80dc981a9601c2405309090e8d",
+              "definition_set_sha256": "6f90b0f7780d2568eb8060e77da6b94d4347e727f0f95e0a31707da7ff0322f5",
+              "generation_context_sha256": "6ad814ba488e8bc26a9d5d185f530d70f608de34264aef6fe62d3b2d77c063cd",
+              "lock_sha256": "669891e25821b36a431d0af940aed02c4d40be6b6972cd9466179b686a2cc370",
+              "pack_id": "nimroel.treskal.villages",
+              "pack_version": "0.1.0",
+              "release_sha256": "45c143a8e997e74617ab5bf9d12245ce3f59e023f7d677c299440d73897808af",
+              "save_schema": "1"
+            },
+            "core_format": "CRPGSAVE v3"
+          }
+        },
+        "doc": {
+          "report": {
+            "checks": 16,
+            "device_execution": "NOT TESTED",
+            "errors": [],
+            "ok": true,
+            "phase": "write",
+            "pid": 28880,
+            "proof": {
+              "generation_context_sha256": "6ad814ba488e8bc26a9d5d185f530d70f608de34264aef6fe62d3b2d77c063cd",
+              "initial_sha256": "029eed6f7a4297a4127a7ab56af43ac9a3d3b3f2ea51934c76ca0263a4289245",
+              "snapshot_sha256": "274861c8d67d1da117f1a1b58f416b7d5b323d80dc981a9601c2405309090e8d",
+              "writer_pid": 28880
+            }
+          },
+          "command": [
+            "<LAB>\\nim\\n\\Tools\\NIM06\\.cache\\windows\\Godot_v4.7.2-stable_win64_console.exe",
+            "--headless",
+            "--path",
+            "<LAB>\\nim\\n\\Game\\Host2D",
+            "--script",
+            "res://tests/nim07_i4_smoke.gd",
+            "--",
+            "--nim07-i4-write"
+          ],
+          "code": 0,
+          "appdata": "<LAB>\\nim\\v001\\doc-write",
+          "log": "<LAB>\\nim\\v001\\doc-write.log",
+          "package": {
+            "sha256": "177aaaae55e4ae5e52a11fb20ee5e9ed0f43a61da22b2f909580746f41a51c60",
+            "bytes": 2099,
+            "header": {
+              "content_contract": "0.1.0",
+              "core_length": "1528",
+              "core_sha256": "274861c8d67d1da117f1a1b58f416b7d5b323d80dc981a9601c2405309090e8d",
+              "definition_set_sha256": "6f90b0f7780d2568eb8060e77da6b94d4347e727f0f95e0a31707da7ff0322f5",
+              "generation_context_sha256": "6ad814ba488e8bc26a9d5d185f530d70f608de34264aef6fe62d3b2d77c063cd",
+              "lock_sha256": "669891e25821b36a431d0af940aed02c4d40be6b6972cd9466179b686a2cc370",
+              "pack_id": "nimroel.treskal.villages",
+              "pack_version": "0.1.0",
+              "release_sha256": "45c143a8e997e74617ab5bf9d12245ce3f59e023f7d677c299440d73897808af",
+              "save_schema": "1"
+            },
+            "core_format": "CRPGSAVE v3"
+          }
+        }
+      },
+      "readers": {
+        "base-to-base": {
+          "report": {
+            "checks": 97,
+            "device_execution": "NOT TESTED",
+            "errors": [],
+            "ok": true,
+            "phase": "read",
+            "pid": 31432,
+            "proof": {
+              "generation_context_sha256": "6ad814ba488e8bc26a9d5d185f530d70f608de34264aef6fe62d3b2d77c063cd",
+              "reader_pid": 31432,
+              "snapshot_sha256": "274861c8d67d1da117f1a1b58f416b7d5b323d80dc981a9601c2405309090e8d",
+              "writer_pid": 28360
+            }
+          },
+          "command": [
+            "<LAB>\\nim\\n\\Tools\\NIM06\\.cache\\windows\\Godot_v4.7.2-stable_win64_console.exe",
+            "--headless",
+            "--path",
+            "<LAB>\\nim\\base",
+            "--script",
+            "res://tests/nim07_i4_smoke.gd",
+            "--",
+            "--nim07-i4-read"
+          ],
+          "code": 0,
+          "appdata": "<LAB>\\nim\\v001\\base-to-base",
+          "log": "<LAB>\\nim\\v001\\base-to-base.log",
+          "backup_sha256": "177aaaae55e4ae5e52a11fb20ee5e9ed0f43a61da22b2f909580746f41a51c60"
+        },
+        "doc-to-doc": {
+          "report": {
+            "checks": 97,
+            "device_execution": "NOT TESTED",
+            "errors": [],
+            "ok": true,
+            "phase": "read",
+            "pid": 13940,
+            "proof": {
+              "generation_context_sha256": "6ad814ba488e8bc26a9d5d185f530d70f608de34264aef6fe62d3b2d77c063cd",
+              "reader_pid": 13940,
+              "snapshot_sha256": "274861c8d67d1da117f1a1b58f416b7d5b323d80dc981a9601c2405309090e8d",
+              "writer_pid": 28880
+            }
+          },
+          "command": [
+            "<LAB>\\nim\\n\\Tools\\NIM06\\.cache\\windows\\Godot_v4.7.2-stable_win64_console.exe",
+            "--headless",
+            "--path",
+            "<LAB>\\nim\\n\\Game\\Host2D",
+            "--script",
+            "res://tests/nim07_i4_smoke.gd",
+            "--",
+            "--nim07-i4-read"
+          ],
+          "code": 0,
+          "appdata": "<LAB>\\nim\\v001\\doc-to-doc",
+          "log": "<LAB>\\nim\\v001\\doc-to-doc.log",
+          "backup_sha256": "177aaaae55e4ae5e52a11fb20ee5e9ed0f43a61da22b2f909580746f41a51c60"
+        },
+        "base-to-doc": {
+          "report": {
+            "checks": 97,
+            "device_execution": "NOT TESTED",
+            "errors": [],
+            "ok": true,
+            "phase": "read",
+            "pid": 31660,
+            "proof": {
+              "generation_context_sha256": "6ad814ba488e8bc26a9d5d185f530d70f608de34264aef6fe62d3b2d77c063cd",
+              "reader_pid": 31660,
+              "snapshot_sha256": "274861c8d67d1da117f1a1b58f416b7d5b323d80dc981a9601c2405309090e8d",
+              "writer_pid": 28360
+            }
+          },
+          "command": [
+            "<LAB>\\nim\\n\\Tools\\NIM06\\.cache\\windows\\Godot_v4.7.2-stable_win64_console.exe",
+            "--headless",
+            "--path",
+            "<LAB>\\nim\\n\\Game\\Host2D",
+            "--script",
+            "res://tests/nim07_i4_smoke.gd",
+            "--",
+            "--nim07-i4-read"
+          ],
+          "code": 0,
+          "appdata": "<LAB>\\nim\\v001\\base-to-doc",
+          "log": "<LAB>\\nim\\v001\\base-to-doc.log",
+          "backup_sha256": "177aaaae55e4ae5e52a11fb20ee5e9ed0f43a61da22b2f909580746f41a51c60"
+        },
+        "doc-to-base": {
+          "report": {
+            "checks": 97,
+            "device_execution": "NOT TESTED",
+            "errors": [],
+            "ok": true,
+            "phase": "read",
+            "pid": 28696,
+            "proof": {
+              "generation_context_sha256": "6ad814ba488e8bc26a9d5d185f530d70f608de34264aef6fe62d3b2d77c063cd",
+              "reader_pid": 28696,
+              "snapshot_sha256": "274861c8d67d1da117f1a1b58f416b7d5b323d80dc981a9601c2405309090e8d",
+              "writer_pid": 28880
+            }
+          },
+          "command": [
+            "<LAB>\\nim\\n\\Tools\\NIM06\\.cache\\windows\\Godot_v4.7.2-stable_win64_console.exe",
+            "--headless",
+            "--path",
+            "<LAB>\\nim\\base",
+            "--script",
+            "res://tests/nim07_i4_smoke.gd",
+            "--",
+            "--nim07-i4-read"
+          ],
+          "code": 0,
+          "appdata": "<LAB>\\nim\\v001\\doc-to-base",
+          "log": "<LAB>\\nim\\v001\\doc-to-base.log",
+          "backup_sha256": "177aaaae55e4ae5e52a11fb20ee5e9ed0f43a61da22b2f909580746f41a51c60"
+        }
+      },
+      "boundary": {
+        "base": {
+          "report": {
+            "errors": [],
+            "ok": true,
+            "pid": 25656,
+            "results": {
+              "catalogue": 21,
+              "corrupt": 5,
+              "future": 2,
+              "lock": "CONTENT_UNTRUSTED_RELEASE",
+              "truncated": 5
+            }
+          },
+          "command": [
+            "<LAB>\\nim\\n\\Tools\\NIM06\\.cache\\windows\\Godot_v4.7.2-stable_win64_console.exe",
+            "--headless",
+            "--path",
+            "<LAB>\\nim\\base",
+            "--script",
+            "res://tests/b04_boundary.gd",
+            "--",
+            "<LAB>\\nim\\fixtures\\base\\treskal.nimv001"
+          ],
+          "code": 0,
+          "appdata": "<LAB>\\nim\\v001\\base-boundary",
+          "log": "<LAB>\\nim\\v001\\base-boundary.log"
+        },
+        "doc": {
+          "report": {
+            "errors": [],
+            "ok": true,
+            "pid": 28388,
+            "results": {
+              "catalogue": 21,
+              "corrupt": 5,
+              "future": 2,
+              "lock": "CONTENT_UNTRUSTED_RELEASE",
+              "truncated": 5
+            }
+          },
+          "command": [
+            "<LAB>\\nim\\n\\Tools\\NIM06\\.cache\\windows\\Godot_v4.7.2-stable_win64_console.exe",
+            "--headless",
+            "--path",
+            "<LAB>\\nim\\n\\Game\\Host2D",
+            "--script",
+            "res://tests/b04_boundary.gd",
+            "--",
+            "<LAB>\\nim\\fixtures\\base\\treskal.nimv001"
+          ],
+          "code": 0,
+          "appdata": "<LAB>\\nim\\v001\\doc-boundary",
+          "log": "<LAB>\\nim\\v001\\doc-boundary.log"
+        }
+      }
+    },
+    "historical_replay": {
+      "writers": {},
+      "readers": {
+        "base-to-doc": {
+          "report": {
+            "checks": 97,
+            "device_execution": "NOT TESTED",
+            "errors": [],
+            "ok": true,
+            "phase": "read",
+            "pid": 28912,
+            "proof": {
+              "generation_context_sha256": "6ad814ba488e8bc26a9d5d185f530d70f608de34264aef6fe62d3b2d77c063cd",
+              "reader_pid": 28912,
+              "snapshot_sha256": "274861c8d67d1da117f1a1b58f416b7d5b323d80dc981a9601c2405309090e8d",
+              "writer_pid": 19788
+            }
+          },
+          "command": [
+            "<LAB>\\nim\\n\\Tools\\NIM06\\.cache\\windows\\Godot_v4.7.2-stable_win64_console.exe",
+            "--headless",
+            "--path",
+            "<LAB>\\nim\\n\\Game\\Host2D",
+            "--script",
+            "res://tests/nim07_i4_smoke.gd",
+            "--",
+            "--nim07-i4-read"
+          ],
+          "code": 0,
+          "appdata": "<LAB>\\nim\\historical\\base-to-doc",
+          "log": "<LAB>\\nim\\historical\\base-to-doc.log",
+          "backup_sha256": "177aaaae55e4ae5e52a11fb20ee5e9ed0f43a61da22b2f909580746f41a51c60"
+        }
+      },
+      "boundary": {}
+    },
+    "historical_boundary": {
+      "report": {
+        "errors": [],
+        "ok": true,
+        "pid": 26644,
+        "results": {
+          "catalogue": 21,
+          "corrupt": 5,
+          "future": 2,
+          "lock": "CONTENT_UNTRUSTED_RELEASE",
+          "truncated": 5
+        }
+      },
+      "command": [
+        "<LAB>\\nim\\n\\Tools\\NIM06\\.cache\\windows\\Godot_v4.7.2-stable_win64_console.exe",
+        "--headless",
+        "--path",
+        "<LAB>\\nim\\n\\Game\\Host2D",
+        "--script",
+        "res://tests/b04_boundary.gd",
+        "--",
+        "<USER>\\Documents\\GitHub\\b04i3-20261201-193127-282\\historical-base\\treskal.nimv001"
+      ],
+      "code": 0,
+      "appdata": "<LAB>\\nim\\boundary-home",
+      "log": "<LAB>\\nim\\historical-boundary.log"
+    },
+    "historical_boundary_log_sha256": "2a2d7ff7b87e0e72c07814222281c7a4380601eb067f064c41ed7c47403dbfe4",
+    "core-ci-pack-tests": {
+      "total": 615,
+      "pass": 614,
+      "skipped": [
+        "ContentPackLoaderFilesystemTest.ReportsUnreadableManifestWhenPlatformEnforcesIt"
+      ],
+      "sha256": "c6f699e43113a74cba22b6c3f28ccaeb6c8fae95a011e316dd57ff01b3659d59"
+    },
+    "core-current-pack-tests": {
+      "total": 12,
+      "pass": 12,
+      "skipped": [],
+      "sha256": "e74dcc62f25b04efca1bda1773d4f9dc339bead89c8cb45ad8cb5ecb47283570"
+    }
+  },
+  "status": "PASS_LOCAL_B04_HISTORICAL_ONLY",
+  "source_report_sha256": "8e67e17124e35b10d2386a655fc04fb0951b78959fdd4be38a561819a1890a07",
+  "scope_limitations": [
+    "Windows x64 headless",
+    "Android/ARM64 físico, exportación e integración productiva excluidos"
+  ]
+}
