@@ -1,0 +1,11 @@
+{
+  "schema_version": 2,
+  "universe_id": "nimroel",
+  "asset_id": "scene_treskal_v1_inn_interior_day_001",
+  "asset_type": "scene",
+  "production_profile": "scene_environment",
+  "classification": {
+    "culture": "norgard",
+    "location": "treskal"
+  }
+}

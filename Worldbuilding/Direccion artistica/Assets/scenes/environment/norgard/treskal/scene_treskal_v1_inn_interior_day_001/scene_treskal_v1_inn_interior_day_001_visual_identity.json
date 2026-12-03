@@ -1,0 +1,43 @@
+{
+  "asset_id": "scene_treskal_v1_inn_interior_day_001",
+  "production_profile": "scene_environment",
+  "status": "candidate_pending_visual_review",
+  "culture": "norgard",
+  "realm": "norgard",
+  "territory": "casa_valrik",
+  "location": "treskal_v1_inn_interior",
+  "subject": "interior_of_modest_rural_inn_common_room",
+  "gameplay_context": "v001_first_village_optional_broken_tool_quest",
+  "viewpoint": "traveler_eye_level_inside_common_room",
+  "environment": "small_working_village_inn",
+  "visible_elements": [
+    "large stone hearth with suspended cauldron",
+    "heavy timber beams and worn plank floor",
+    "rustic tables, benches and stools",
+    "simple tavern counter and shelves with pottery",
+    "barrels, mugs, sacks and domestic utensils",
+    "stair to upper floor and rear service doorway",
+    "a few generic villagers resting or conversing",
+    "daylight entering through windows mixed with firelight"
+  ],
+  "time_of_day": "daylight",
+  "weather": "clear_or_partly_clear_outside_inferred",
+  "season": "not_canonically_defined",
+  "visual_language": "cinematic_naturalistic_realism",
+  "orientation": "landscape",
+  "master_dimensions": {
+    "width": 1664,
+    "height": 936
+  },
+  "aspect_ratio": "16:9_exact",
+  "narrative_continuity": [
+    "not an exact architectural plan of the final procedural village inn",
+    "villagers shown are ambient and not named canon NPCs",
+    "no fixed broken tool, quest giver or solved quest state is depicted",
+    "interior supports V1 atmosphere without closing future worldbuilding decisions"
+  ],
+  "known_visual_review_items": [
+    "final approval should decide whether this degree of warmth and occupancy matches the V1 route pacing",
+    "counter layout, staircase and pottery remain visual support, not authoritative interactive inventories"
+  ]
+}
